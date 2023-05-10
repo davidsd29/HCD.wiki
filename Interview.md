@@ -1,0 +1,29 @@
+# Interview
+
+Voor de interview heb ik vragen gemaakt zodat ik voorbereid de interview kon houden. Echter kon ik er helaas niet bhij zijn wegens persoonlijke redenen. Mijn inerview plan heb ik wel gedeeld met mijn groep, zodat zij ook ene richtlijn hadden en ik uiteindelijk ook achter de informatie kan komen die ik wilde weten. jammer genoeg is dat toch wel anders dan zelf interactie hebben met de klant zelf. Gelukkking was er van de interview ook een opname gemaakt, hierdoor kon ik gezichts uitdryukkingen waarnemen en manier van handelen.
+
+## Vragen
+
+Geeft u toestemming om het interview vast te leggen?
+Heeft u ergens bezwaar mee?
+
+| Vragen                                                                                                          | Antwoorden                                                                                                                                                                                                     |
+| --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bent u blind geboren of blind geworden ?                                                                        | Geboren                                                                                                                                                                                                        |
+| Hoe ziet uw dagelijks leven eruit?                                                                              | Gewoon naar werk met ov, soms thuis, soms op kantoor. Bij cliëntenbelang Amsterdam.                                                                                                                            |
+| Hoe kiest u nu uw kleding?                                                                                      | Sommige stukken zijn makkelijk te identificeren op bijvoorbeeld gevoel, maar bijvoorbeeld hemden of panties zijn lastiger uit elkaar te halen.                                                                 |
+| Waaraan identificeert u uw kledingstukken?                                                                      | Stof, vorm                                                                                                                                                                                                     |
+| Krijgt u veel hulp thuis ? If i may ask                                                                         | Nee, is meestal niet nodig, behalve bij twijfel.                                                                                                                                                               |
+| Wat zijn uw irritaties aan applicaties/website met uw screen reader?                                            | Hangt heel erg van de site af, soms is het helemaal niet toegankelijk. Soms komen er popups in de weg, knoppen hebben geen tekst / label.                                                                      |
+| Vindt u het gebruik van een mobiel fijn?(En welke telefoon heeft u?) Zo nee wat gebruikt u dan als alternatief? | Ja een iphone 10                                                                                                                                                                                               |
+| Heeft u op het web een ervaring gehad wat u echt fijn vond en uw beperking helemaal ondersteunde?               | Zoeken in google, gebruikt vaker / liever apps dan websites. Websites doen vaak veel verschillende dingen dus minder overzicht. Apps doen meestal 1 ding goed. Goede website: [lovely.com](http://lovely.com/) |
+| Maakt u gebruik van siri en wat vind u ervan                                                                    | Niet zo vaak, is heel traag of suf, heeft thuis wel een google nest. Gebruikt ze vooral voor de thermostaat, die digitaal is                                                                                   |
+| Heeft u zelf misschien ideeën of voorkeur naar een oplossing?                                                   | Nee                                                                                                                                                                                                            |
+|                                                                                                                 |                                                                                                                                                                                                                |
+
+### Extra intersante bevindingen
+
+-  Ze doet niet vaak aan online shoppen omdat beschrijvingen bijvoorbeeld niet specifiek of goed zijn of omdat maten niet voor alle merken overeen komen.
+-  Doordat ze blind is focused zo veel meer op der andere zintuigen. Zoals der gehoor. Ze heeft een super snelle screen reader Waareme ze zo sites, berichten ect kan beluisteren
+-  Om iets te bevestigen moet ze een dubble tap doen op de scherm. Deze gesture wordt op haar telefoon gezien als een submit. En enkel klikken om het voorte lezen.
+-  Ze maakt gebruik van de nvda screenreader op windows, maar gebruikt google chrome voornamelijk.

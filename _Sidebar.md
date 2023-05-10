@@ -1,0 +1,5 @@
+* [Home](https://github.com/davidsd29/HCD/wiki/Home)
+* [Interaction](https://github.com/davidsd29/HCD/wiki/Interaction)
+* [Interview](https://github.com/davidsd29/HCD/wiki/Interview)
+* [Bevindingen](https://github.com/davidsd29/HCD/wiki/Bevindingen)
+* [User Scenario](https://github.com/davidsd29/HCD/wiki/User_scenario)
