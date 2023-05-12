@@ -16,6 +16,8 @@ Seeing AI is een gratis app die de wereld om je heen vertelt. Dit lopende onderz
 
 Be My Eyes is gemaakt om mensen die blind of slechtziend zijn te helpen. De app bestaat uit een wereldwijde gemeenschap van blinde en slechtziende mensen en ziende vrijwilligers. Wanneer blinde of slechtziende gebruikers hulp vragen via de app stuurt Be My Eyes een notificatie naar verschillende gebruikers. De app koppelt blinde of slechtziende gebruikers met ziende vrijwilligers op basis van taal of tijdzone. De eerste vrijwilliger die het verzoek beantwoordt, wordt verbonden met die specifieke gebruiker en ontvangt live videobeelden van de camera aan de achterzijde van de smartphone van de gebruiker. De audioverbinding stelt de gebruiker en de vrijwilliger in staat om de taak samen op te lossen.
 
+Dit vond ik een intressante applicatie, en ook mooi om te zien dat er mensen vrijwillig elkaar willen helpen. Ik besloot voor mijn onderzoek zelf mee te doen en de app te installeren. Hier kunnen mensen die hulp nodig hebben een verzoek in dienen en jij als vrijwilliger kan ze daarmee helpen. Hierbij kan je denken aan lezen van labels, kleding matchen ect. Dit wordt dan gedaan via live video. Net als hoe technologie de mens kan helpen kan de mens ook de mens helpen!
+
 ## Testen bevindingen
 
 --------
