@@ -27,3 +27,8 @@ Heeft u ergens bezwaar mee?
 -  Doordat ze blind is focused zo veel meer op der andere zintuigen. Zoals der gehoor. Ze heeft een super snelle screen reader Waareme ze zo sites, berichten ect kan beluisteren
 -  Om iets te bevestigen moet ze een dubble tap doen op de scherm. Deze gesture wordt op haar telefoon gezien als een submit. En enkel klikken om het voorte lezen.
 -  Ze maakt gebruik van de nvda screenreader op windows, maar gebruikt google chrome voornamelijk.
+
+# Prioritise Identity
+Prioriteit geven aan identiteit bij ontwerp en productontwikkeling houdt in dat rekening wordt gehouden met de culturele, sociale en persoonlijke identiteit van de personen die het product zullen gebruiken. Deze benadering erkent dat mensen unieke identiteiten hebben die hun voorkeuren, behoeften en gedrag beïnvloeden, en dat producten die zijn ontworpen met deze identiteiten in het achterhoofd, waarschijnlijk relevanter, toegankelijker en wenselijker zijn voor de beoogde gebruikers.
+
+Petra is blind met een hoofdletter B. Dat houdt in dat ze blind is geboren. Voor een gebruiker zonder een blinde beperkingen, zou je gebruikelijk de applicatie mooi stylen en buttons een 'default' positie aan geven. Hierbij kan je denken aan een hamburger menu, items een drop down geven als er meerdere items geselecteerd moeten worden ect. Zulke dingen zijn niet echt passend bij Petra. Zij maakt gebruikt van een screen reader. Dus je wilt niet veel ditjes en datjes eraan toevoegen want niet alles is relevant.
