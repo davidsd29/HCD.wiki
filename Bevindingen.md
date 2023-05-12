@@ -29,3 +29,7 @@ Hieruit had ik een kleine testje opgezet. Daar zijn de volgende bevindingen uit 
 
 - Er moet duidelijker worden gegeven of de kledingstukken bij elkaar passen of niet.
 - Het moet duidelijk zijn wanneer het einde van de pagina bereikt is.
+
+Gebasseerd op hoe Petra haar mobiel gebruikt kwam ik op het idee voor mijn ontwerp. Hierbij wordt de scherm verdeeld in 6 stukken. De scherm wordt een 'knop' device. Aangezien ze veel met der telefoon bezig is weet ze wat boven is en wat beneden is. Hierdoor zou ze ook opties kunnen klikken in het midden. Dit leek me handig omdat ze zo een gewenning kan creëren van waar de knoppen zijn. Hierdoor kan ze snel door de applictie heen en hoeft ze niet te wachten tot dat alles gelezen is want ze weet al waar alles staat.
+
+Stel dat ze het niet meer weet dan heeft ze een handige screen reader. Want ze kan op een knop drukken en dan wordt het voorgelezen. Pas als ze dubbel erop drukt wordt de knop bevestiged/aangevinkt.
