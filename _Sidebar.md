@@ -1,5 +1,7 @@
 * [Home](https://github.com/davidsd29/HCD/wiki/Home)
 * [Interaction](https://github.com/davidsd29/HCD/wiki/Interaction)
 * [Interview](https://github.com/davidsd29/HCD/wiki/Interview)
-* [Bevindingen](https://github.com/davidsd29/HCD/wiki/Bevindingen)
+* [Onderzoek](https://github.com/davidsd29/HCD/wiki/Onderzoek)
+* [Testing](https://github.com/davidsd29/HCD/wiki/Testen)
+* [Design Principle](https://github.com/davidsd29/HCD/wiki/Design)
 * [User Scenario](https://github.com/davidsd29/HCD/wiki/User_scenario)

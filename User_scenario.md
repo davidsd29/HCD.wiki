@@ -6,5 +6,4 @@ Op een typische dag werkt Petra vanuit huis en gebruikt ze haar computer om haar
 
 Na haar werkdag gebruikt Petra haar computer ook voor haar eigen vertaalbureau en om zich aan te melden als vrijwilliger bij de luisterlijn. Als ze klaar is met werken, gaat Petra graag sporten. Ze heeft moeite met kleding uitzoken omdat ze niet precies weet hoe al haar kleding eruit ziet, ze wwet soms niet wat ze aan moest trekken. Daarom zou het handig zijn om iemand anders in je virtuele kledingkast mee te laten kijken. Ook: heb ik eigenlijk wel dit kledingstuk vast of is dit iets anders?
 
-
 Het is belangrijk dat Petra toegang heeft tot hulpmiddelen die haar in staat stellen om haar werk te doen en haar persoonlijke leven te leiden. Een app of website die gemakkelijk toegankelijk is en geoptimaliseerd is voor gebruik met hulpmiddelen zoals een screenreader zou het leven van Petra aanzienlijk kunnen verbeteren.
